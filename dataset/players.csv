@@ -1,0 +1,101 @@
+Player_ID,Player_Name,Team,Matches,Runs,Wickets,Average,Strike_Rate,Centuries,Fifties
+1,Player_001,Chennai Super Kings,6,841,13,105.12,157.74,3,5
+2,Player_002,Chennai Super Kings,17,240,32,14.12,177.18,3,6
+3,Player_003,Chennai Super Kings,15,815,17,815.0,130.07,3,1
+4,Player_004,Chennai Super Kings,12,57,25,3.17,94.39,0,1
+5,Player_005,Chennai Super Kings,11,807,16,73.36,81.39,4,1
+6,Player_006,Chennai Super Kings,18,798,9,266.0,102.97,2,6
+7,Player_007,Chennai Super Kings,6,792,27,113.14,93.18,1,0
+8,Player_008,Chennai Super Kings,16,682,34,56.83,147.77,2,6
+9,Player_009,Chennai Super Kings,8,498,9,71.14,92.18,4,5
+10,Player_010,Chennai Super Kings,6,720,28,240.0,130.63,4,5
+11,Player_011,Mumbai Indians,13,313,9,22.36,149.43,4,7
+12,Player_012,Mumbai Indians,20,792,25,56.57,138.11,2,5
+13,Player_013,Mumbai Indians,16,578,28,192.67,99.98,3,8
+14,Player_014,Mumbai Indians,17,486,16,81.0,160.41,1,8
+15,Player_015,Mumbai Indians,16,530,26,106.0,151.54,3,10
+16,Player_016,Mumbai Indians,17,590,9,42.14,153.9,3,8
+17,Player_017,Mumbai Indians,13,85,2,5.67,93.11,1,5
+18,Player_018,Mumbai Indians,7,182,3,12.13,92.38,1,5
+19,Player_019,Mumbai Indians,18,283,16,14.89,172.76,0,2
+20,Player_020,Mumbai Indians,12,158,32,9.88,119.76,0,6
+21,Player_021,Royal Challengers Bengaluru,13,468,4,66.86,110.09,2,1
+22,Player_022,Royal Challengers Bengaluru,10,685,16,228.33,128.86,2,10
+23,Player_023,Royal Challengers Bengaluru,7,672,25,51.69,146.29,0,9
+24,Player_024,Royal Challengers Bengaluru,19,498,7,26.21,175.56,2,1
+25,Player_025,Royal Challengers Bengaluru,17,863,25,43.15,108.64,3,8
+26,Player_026,Royal Challengers Bengaluru,15,587,11,117.4,172.48,1,1
+27,Player_027,Royal Challengers Bengaluru,11,125,29,25.0,82.49,1,7
+28,Player_028,Royal Challengers Bengaluru,18,777,20,777.0,135.52,1,0
+29,Player_029,Royal Challengers Bengaluru,13,596,19,198.67,143.4,2,5
+30,Player_030,Royal Challengers Bengaluru,12,653,6,54.42,90.59,1,7
+31,Player_031,Kolkata Knight Riders,12,587,16,53.36,94.03,3,8
+32,Player_032,Kolkata Knight Riders,8,576,30,72.0,121.91,1,4
+33,Player_033,Kolkata Knight Riders,6,136,0,19.43,176.62,2,10
+34,Player_034,Kolkata Knight Riders,13,581,27,34.18,139.6,1,8
+35,Player_035,Kolkata Knight Riders,19,805,17,80.5,173.3,0,2
+36,Player_036,Kolkata Knight Riders,6,339,25,19.94,160.44,3,7
+37,Player_037,Kolkata Knight Riders,18,623,23,31.15,126.74,1,8
+38,Player_038,Kolkata Knight Riders,18,79,15,11.29,158.48,1,3
+39,Player_039,Kolkata Knight Riders,9,380,11,76.0,81.78,3,8
+40,Player_040,Kolkata Knight Riders,15,465,22,23.25,90.91,4,9
+41,Player_041,Rajasthan Royals,7,984,5,75.69,162.94,3,8
+42,Player_042,Rajasthan Royals,17,254,21,42.33,159.68,4,8
+43,Player_043,Rajasthan Royals,16,312,3,24.0,103.26,4,6
+44,Player_044,Rajasthan Royals,10,438,23,39.82,133.08,2,2
+45,Player_045,Rajasthan Royals,6,994,22,52.32,140.6,3,8
+46,Player_046,Rajasthan Royals,20,861,3,143.5,166.77,1,4
+47,Player_047,Rajasthan Royals,12,82,27,4.1,140.31,2,5
+48,Player_048,Rajasthan Royals,19,272,14,14.32,121.26,2,3
+49,Player_049,Rajasthan Royals,15,831,28,207.75,117.42,4,3
+50,Player_050,Rajasthan Royals,17,105,1,26.25,122.59,4,1
+51,Player_051,Sunrisers Hyderabad,17,863,6,78.45,145.19,2,10
+52,Player_052,Sunrisers Hyderabad,8,317,17,317.0,166.75,3,1
+53,Player_053,Sunrisers Hyderabad,10,922,6,153.67,125.39,1,0
+54,Player_054,Sunrisers Hyderabad,12,329,11,36.56,104.78,4,10
+55,Player_055,Sunrisers Hyderabad,12,463,23,23.15,103.67,2,6
+56,Player_056,Sunrisers Hyderabad,5,679,5,33.95,154.6,2,4
+57,Player_057,Sunrisers Hyderabad,13,170,24,42.5,161.66,3,8
+58,Player_058,Sunrisers Hyderabad,7,579,3,32.17,90.53,3,4
+59,Player_059,Sunrisers Hyderabad,16,530,6,265.0,86.66,0,1
+60,Player_060,Sunrisers Hyderabad,15,795,21,53.0,139.44,1,8
+61,Player_061,Delhi Capitals,19,997,28,58.65,94.62,0,1
+62,Player_062,Delhi Capitals,16,681,6,37.83,162.47,3,6
+63,Player_063,Delhi Capitals,10,439,10,87.8,111.03,0,10
+64,Player_064,Delhi Capitals,20,436,33,24.22,94.39,1,10
+65,Player_065,Delhi Capitals,11,447,35,149.0,172.1,2,3
+66,Player_066,Delhi Capitals,10,824,20,74.91,96.55,3,8
+67,Player_067,Delhi Capitals,19,355,16,35.5,108.47,2,6
+68,Player_068,Delhi Capitals,10,208,12,29.71,95.36,4,5
+69,Player_069,Delhi Capitals,6,367,22,367.0,91.55,4,1
+70,Player_070,Delhi Capitals,12,71,21,4.44,82.11,0,4
+71,Player_071,Punjab Kings,17,150,10,21.43,85.54,4,7
+72,Player_072,Punjab Kings,8,135,0,9.64,97.46,3,10
+73,Player_073,Punjab Kings,12,783,5,87.0,85.34,3,0
+74,Player_074,Punjab Kings,7,736,34,92.0,139.11,0,7
+75,Player_075,Punjab Kings,15,712,15,39.56,148.07,3,9
+76,Player_076,Punjab Kings,12,489,17,244.5,119.36,3,10
+77,Player_077,Punjab Kings,10,731,16,48.73,111.8,2,4
+78,Player_078,Punjab Kings,8,203,28,13.53,130.45,0,1
+79,Player_079,Punjab Kings,14,906,2,113.25,167.5,2,2
+80,Player_080,Punjab Kings,15,526,2,87.67,165.11,4,9
+81,Player_081,Gujarat Titans,20,942,9,942.0,84.35,3,9
+82,Player_082,Gujarat Titans,11,194,17,10.21,98.15,0,7
+83,Player_083,Gujarat Titans,7,522,24,27.47,103.67,4,1
+84,Player_084,Gujarat Titans,18,712,17,142.4,104.94,4,1
+85,Player_085,Gujarat Titans,15,521,15,521.0,137.12,0,5
+86,Player_086,Gujarat Titans,16,474,33,158.0,121.63,4,6
+87,Player_087,Gujarat Titans,6,208,5,104.0,84.93,2,0
+88,Player_088,Gujarat Titans,9,412,20,24.24,117.36,2,7
+89,Player_089,Gujarat Titans,17,277,19,15.39,132.38,2,5
+90,Player_090,Gujarat Titans,18,336,17,84.0,90.17,3,0
+91,Player_091,Lucknow Super Giants,11,700,29,46.67,163.35,4,1
+92,Player_092,Lucknow Super Giants,17,649,9,162.25,85.2,3,4
+93,Player_093,Lucknow Super Giants,18,627,34,78.38,172.48,4,7
+94,Player_094,Lucknow Super Giants,11,394,11,32.83,89.91,4,9
+95,Player_095,Lucknow Super Giants,19,962,19,64.13,164.36,0,4
+96,Player_096,Lucknow Super Giants,9,133,18,7.39,170.27,1,3
+97,Player_097,Lucknow Super Giants,8,375,30,375.0,177.96,3,10
+98,Player_098,Lucknow Super Giants,15,162,15,40.5,160.2,2,5
+99,Player_099,Lucknow Super Giants,15,372,10,62.0,157.95,0,3
+100,Player_100,Lucknow Super Giants,7,964,0,137.71,144.25,0,4

@@ -1,0 +1,38 @@
+SPORTS PERFORMANCE ANALYSIS
+STATISTICAL ANALYSIS REPORT
+=============================================
+
+Total Players: 100
+Total Runs: 51654
+Total Wickets: 1676
+Average Runs: 516.54
+Average Wickets: 16.76
+Median Runs: 521.50
+Median Wickets: 17.00
+Runs Standard Deviation: 262.10
+Wickets Standard Deviation: 9.61
+Runs-Average Correlation: 0.34
+
+TOP 10 OVERALL RUN SCORERS
+1. Player_061 - 997 runs
+2. Player_045 - 994 runs
+3. Player_041 - 984 runs
+4. Player_100 - 964 runs
+5. Player_095 - 962 runs
+6. Player_081 - 942 runs
+7. Player_053 - 922 runs
+8. Player_079 - 906 runs
+9. Player_025 - 863 runs
+10. Player_051 - 863 runs
+
+TOP 10 WICKET TAKERS
+1. Player_065 - 35 wickets
+2. Player_093 - 34 wickets
+3. Player_074 - 34 wickets
+4. Player_008 - 34 wickets
+5. Player_064 - 33 wickets
+6. Player_086 - 33 wickets
+7. Player_002 - 32 wickets
+8. Player_020 - 32 wickets
+9. Player_097 - 30 wickets
+10. Player_032 - 30 wickets

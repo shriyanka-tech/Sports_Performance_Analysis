@@ -1,0 +1,32 @@
+Player_ID,Player_Name,Team,Matches,Runs,Wickets,Average,Strike_Rate,Runs_Per_Match,Wickets_Per_Match
+1,Player_001,Chennai Super Kings,6,841,13,105.12,157.74,140.17,2.17
+3,Player_003,Chennai Super Kings,15,815,17,815.0,130.07,54.33,1.13
+5,Player_005,Chennai Super Kings,11,807,16,73.36,81.39,73.36,1.45
+7,Player_007,Chennai Super Kings,6,792,27,113.14,93.18,132.0,4.5
+8,Player_008,Chennai Super Kings,16,682,34,56.83,147.77,42.62,2.12
+10,Player_010,Chennai Super Kings,6,720,28,240.0,130.63,120.0,4.67
+12,Player_012,Mumbai Indians,20,792,25,56.57,138.11,39.6,1.25
+13,Player_013,Mumbai Indians,16,578,28,192.67,99.98,36.12,1.75
+15,Player_015,Mumbai Indians,16,530,26,106.0,151.54,33.12,1.62
+22,Player_022,Royal Challengers Bengaluru,10,685,16,228.33,128.86,68.5,1.6
+23,Player_023,Royal Challengers Bengaluru,7,672,25,51.69,146.29,96.0,3.57
+25,Player_025,Royal Challengers Bengaluru,17,863,25,43.15,108.64,50.76,1.47
+26,Player_026,Royal Challengers Bengaluru,15,587,11,117.4,172.48,39.13,0.73
+28,Player_028,Royal Challengers Bengaluru,18,777,20,777.0,135.52,43.17,1.11
+29,Player_029,Royal Challengers Bengaluru,13,596,19,198.67,143.4,45.85,1.46
+31,Player_031,Kolkata Knight Riders,12,587,16,53.36,94.03,48.92,1.33
+32,Player_032,Kolkata Knight Riders,8,576,30,72.0,121.91,72.0,3.75
+35,Player_035,Kolkata Knight Riders,19,805,17,80.5,173.3,42.37,0.89
+45,Player_045,Rajasthan Royals,6,994,22,52.32,140.6,165.67,3.67
+49,Player_049,Rajasthan Royals,15,831,28,207.75,117.42,55.4,1.87
+60,Player_060,Sunrisers Hyderabad,15,795,21,53.0,139.44,53.0,1.4
+61,Player_061,Delhi Capitals,19,997,28,58.65,94.62,52.47,1.47
+66,Player_066,Delhi Capitals,10,824,20,74.91,96.55,82.4,2.0
+74,Player_074,Punjab Kings,7,736,34,92.0,139.11,105.14,4.86
+75,Player_075,Punjab Kings,15,712,15,39.56,148.07,47.47,1.0
+77,Player_077,Punjab Kings,10,731,16,48.73,111.8,73.1,1.6
+84,Player_084,Gujarat Titans,18,712,17,142.4,104.94,39.56,0.94
+85,Player_085,Gujarat Titans,15,521,15,521.0,137.12,34.73,1.0
+91,Player_091,Lucknow Super Giants,11,700,29,46.67,163.35,63.64,2.64
+93,Player_093,Lucknow Super Giants,18,627,34,78.38,172.48,34.83,1.89
+95,Player_095,Lucknow Super Giants,19,962,19,64.13,164.36,50.63,1.0
